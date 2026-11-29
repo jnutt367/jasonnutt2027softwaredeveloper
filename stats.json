@@ -66,27 +66,27 @@
     },
     {
       "branch": "channel",
-      "display": "163,222",
+      "display": "164,473",
       "freshness": "daily",
       "freshness_label": "Updated daily",
       "href": "https://www.youtube.com/channel/UC1ryMv3ldYCOgshChVrqZNQ",
       "id": "yt_views",
       "label": "YouTube total views",
       "source_label": "TruVINE channel · YouTube",
-      "updated_at": "2026-11-26",
-      "value": 163222
+      "updated_at": "2026-11-29",
+      "value": 164473
     },
     {
       "branch": "channel",
-      "display": "413",
+      "display": "416",
       "freshness": "daily",
       "freshness_label": "Updated daily",
       "href": "https://www.youtube.com/channel/UC1ryMv3ldYCOgshChVrqZNQ",
       "id": "yt_videos",
       "label": "YouTube videos",
       "source_label": "TruVINE channel · YouTube",
-      "updated_at": "2026-11-26",
-      "value": 413
+      "updated_at": "2026-11-29",
+      "value": 416
     },
     {
       "branch": "app",
@@ -97,7 +97,7 @@
       "id": "wogr_books",
       "label": "Books in the app",
       "source_label": "Word of God Risen · data/books.ts",
-      "updated_at": "2026-11-26",
+      "updated_at": "2026-11-29",
       "value": 78
     },
     {
@@ -109,7 +109,7 @@
       "id": "wogr_crossrefs",
       "label": "Cross-references",
       "source_label": "Word of God Risen · data/cross-refs.json (10,000 verse keys)",
-      "updated_at": "2026-11-26",
+      "updated_at": "2026-11-29",
       "value": 96177
     },
     {
@@ -133,7 +133,7 @@
       "id": "wogr_covers",
       "label": "Designed book covers",
       "source_label": "Word of God Risen · one Pixar-style cover per book",
-      "updated_at": "2026-11-26",
+      "updated_at": "2026-11-29",
       "value": 78
     },
     {
@@ -157,7 +157,7 @@
       "id": "wogr_commits",
       "label": "Commits on the flagship repo",
       "source_label": "github.com/jnutt367/word-of-god-risen",
-      "updated_at": "2026-11-26",
+      "updated_at": "2026-11-29",
       "value": 1059
     },
     {
@@ -253,7 +253,7 @@
       "id": "automations",
       "label": "Automated watchers running",
       "source_label": "Channel spike watch · Shorts thumbnail guard · weekly site check",
-      "updated_at": "2026-11-26",
+      "updated_at": "2026-11-29",
       "value": 3
     },
     {
