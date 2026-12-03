@@ -54,39 +54,39 @@
   "data": [
     {
       "branch": "channel",
-      "display": "945",
+      "display": "943",
       "freshness": "daily",
       "freshness_label": "Updated daily",
       "href": "https://www.youtube.com/channel/UC1ryMv3ldYCOgshChVrqZNQ",
       "id": "yt_subs",
       "label": "YouTube subscribers",
       "source_label": "TruVINE channel · YouTube",
-      "updated_at": "2026-11-26",
-      "value": 945
+      "updated_at": "2026-12-03",
+      "value": 943
     },
     {
       "branch": "channel",
-      "display": "164,508",
+      "display": "164,674",
       "freshness": "daily",
       "freshness_label": "Updated daily",
       "href": "https://www.youtube.com/channel/UC1ryMv3ldYCOgshChVrqZNQ",
       "id": "yt_views",
       "label": "YouTube total views",
       "source_label": "TruVINE channel · YouTube",
-      "updated_at": "2026-12-01",
-      "value": 164508
+      "updated_at": "2026-12-03",
+      "value": 164674
     },
     {
       "branch": "channel",
-      "display": "417",
+      "display": "418",
       "freshness": "daily",
       "freshness_label": "Updated daily",
       "href": "https://www.youtube.com/channel/UC1ryMv3ldYCOgshChVrqZNQ",
       "id": "yt_videos",
       "label": "YouTube videos",
       "source_label": "TruVINE channel · YouTube",
-      "updated_at": "2026-12-01",
-      "value": 417
+      "updated_at": "2026-12-03",
+      "value": 418
     },
     {
       "branch": "app",
@@ -97,7 +97,7 @@
       "id": "wogr_books",
       "label": "Books in the app",
       "source_label": "Word of God Risen · data/books.ts",
-      "updated_at": "2026-12-01",
+      "updated_at": "2026-12-03",
       "value": 78
     },
     {
@@ -109,7 +109,7 @@
       "id": "wogr_crossrefs",
       "label": "Cross-references",
       "source_label": "Word of God Risen · data/cross-refs.json (10,000 verse keys)",
-      "updated_at": "2026-12-01",
+      "updated_at": "2026-12-03",
       "value": 96177
     },
     {
@@ -133,7 +133,7 @@
       "id": "wogr_covers",
       "label": "Designed book covers",
       "source_label": "Word of God Risen · one Pixar-style cover per book",
-      "updated_at": "2026-12-01",
+      "updated_at": "2026-12-03",
       "value": 78
     },
     {
@@ -157,7 +157,7 @@
       "id": "wogr_commits",
       "label": "Commits on the flagship repo",
       "source_label": "github.com/jnutt367/word-of-god-risen",
-      "updated_at": "2026-12-01",
+      "updated_at": "2026-12-03",
       "value": 1059
     },
     {
@@ -253,7 +253,7 @@
       "id": "automations",
       "label": "Automated watchers running",
       "source_label": "Channel spike watch · Shorts thumbnail guard · weekly site check",
-      "updated_at": "2026-12-01",
+      "updated_at": "2026-12-03",
       "value": 3
     },
     {
