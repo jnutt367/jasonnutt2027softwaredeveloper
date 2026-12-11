@@ -186,7 +186,7 @@
     },
     {
       "branch": "code",
-      "display": "Dec 10, 2026",
+      "display": "Dec 11, 2026",
       "freshness": "hourly",
       "freshness_label": "Updated daily",
       "href": "https://github.com/jnutt367",
@@ -194,7 +194,7 @@
       "label": "Latest code push",
       "source_label": "GitHub · @jnutt367",
       "updated_at": "2026-12-11",
-      "value": "2026-12-10"
+      "value": "2026-12-11"
     },
     {
       "branch": "films",
