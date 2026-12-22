@@ -54,7 +54,7 @@
   "data": [
     {
       "branch": "channel",
-      "display": "955",
+      "display": "956",
       "freshness": "daily",
       "freshness_label": "Updated daily",
       "href": "https://www.youtube.com/channel/UC1ryMv3ldYCOgshChVrqZNQ",
@@ -62,11 +62,11 @@
       "label": "YouTube subscribers",
       "source_label": "TruVINE channel · YouTube",
       "updated_at": "2026-12-22",
-      "value": 955
+      "value": 956
     },
     {
       "branch": "channel",
-      "display": "166,123",
+      "display": "166,146",
       "freshness": "daily",
       "freshness_label": "Updated daily",
       "href": "https://www.youtube.com/channel/UC1ryMv3ldYCOgshChVrqZNQ",
@@ -74,11 +74,11 @@
       "label": "YouTube total views",
       "source_label": "TruVINE channel · YouTube",
       "updated_at": "2026-12-22",
-      "value": 166123
+      "value": 166146
     },
     {
       "branch": "channel",
-      "display": "423",
+      "display": "424",
       "freshness": "daily",
       "freshness_label": "Updated daily",
       "href": "https://www.youtube.com/channel/UC1ryMv3ldYCOgshChVrqZNQ",
@@ -86,7 +86,7 @@
       "label": "YouTube videos",
       "source_label": "TruVINE channel · YouTube",
       "updated_at": "2026-12-22",
-      "value": 423
+      "value": 424
     },
     {
       "branch": "app",
@@ -169,7 +169,7 @@
       "id": "gh_repos",
       "label": "Public repositories",
       "source_label": "GitHub · @jnutt367, building since 2020",
-      "updated_at": "2026-12-21",
+      "updated_at": "2026-12-22",
       "value": 278
     },
     {
@@ -181,20 +181,20 @@
       "id": "gh_followers",
       "label": "GitHub followers",
       "source_label": "GitHub · @jnutt367",
-      "updated_at": "2026-12-21",
+      "updated_at": "2026-12-22",
       "value": 22
     },
     {
       "branch": "code",
-      "display": "Dec 20, 2026",
+      "display": "Dec 21, 2026",
       "freshness": "hourly",
       "freshness_label": "Updated daily",
       "href": "https://github.com/jnutt367",
       "id": "gh_activity",
       "label": "Latest code push",
       "source_label": "GitHub · @jnutt367",
-      "updated_at": "2026-12-21",
-      "value": "2026-12-20"
+      "updated_at": "2026-12-22",
+      "value": "2026-12-21"
     },
     {
       "branch": "films",
@@ -265,8 +265,8 @@
       "id": "portfolio_deploy",
       "label": "This portfolio last deployed",
       "source_label": "GitHub · this site's repo",
-      "updated_at": "2026-12-21",
-      "value": "2026-12-21"
+      "updated_at": "2026-12-22",
+      "value": "2026-12-22"
     },
     {
       "branch": "code",
