@@ -66,7 +66,7 @@
     },
     {
       "branch": "channel",
-      "display": "166,641",
+      "display": "166,985",
       "freshness": "daily",
       "freshness_label": "Updated daily",
       "href": "https://www.youtube.com/channel/UC1ryMv3ldYCOgshChVrqZNQ",
@@ -74,7 +74,7 @@
       "label": "YouTube total views",
       "source_label": "TruVINE channel · YouTube",
       "updated_at": "2026-12-23",
-      "value": 166641
+      "value": 166985
     },
     {
       "branch": "channel",
@@ -169,7 +169,7 @@
       "id": "gh_repos",
       "label": "Public repositories",
       "source_label": "GitHub · @jnutt367, building since 2020",
-      "updated_at": "2026-12-22",
+      "updated_at": "2026-12-23",
       "value": 278
     },
     {
@@ -181,20 +181,20 @@
       "id": "gh_followers",
       "label": "GitHub followers",
       "source_label": "GitHub · @jnutt367",
-      "updated_at": "2026-12-22",
+      "updated_at": "2026-12-23",
       "value": 22
     },
     {
       "branch": "code",
-      "display": "Dec 20, 2026",
+      "display": "Dec 22, 2026",
       "freshness": "hourly",
       "freshness_label": "Updated daily",
       "href": "https://github.com/jnutt367",
       "id": "gh_activity",
       "label": "Latest code push",
       "source_label": "GitHub · @jnutt367",
-      "updated_at": "2026-12-22",
-      "value": "2026-12-20"
+      "updated_at": "2026-12-23",
+      "value": "2026-12-22"
     },
     {
       "branch": "films",
@@ -265,8 +265,8 @@
       "id": "portfolio_deploy",
       "label": "This portfolio last deployed",
       "source_label": "GitHub · this site's repo",
-      "updated_at": "2026-12-22",
-      "value": "2026-12-22"
+      "updated_at": "2026-12-23",
+      "value": "2026-12-23"
     },
     {
       "branch": "code",
