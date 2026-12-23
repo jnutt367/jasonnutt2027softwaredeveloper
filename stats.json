@@ -54,7 +54,7 @@
   "data": [
     {
       "branch": "channel",
-      "display": "963",
+      "display": "966",
       "freshness": "daily",
       "freshness_label": "Updated daily",
       "href": "https://www.youtube.com/channel/UC1ryMv3ldYCOgshChVrqZNQ",
@@ -62,11 +62,11 @@
       "label": "YouTube subscribers",
       "source_label": "TruVINE channel · YouTube",
       "updated_at": "2026-12-23",
-      "value": 963
+      "value": 966
     },
     {
       "branch": "channel",
-      "display": "166,985",
+      "display": "167,118",
       "freshness": "daily",
       "freshness_label": "Updated daily",
       "href": "https://www.youtube.com/channel/UC1ryMv3ldYCOgshChVrqZNQ",
@@ -74,11 +74,11 @@
       "label": "YouTube total views",
       "source_label": "TruVINE channel · YouTube",
       "updated_at": "2026-12-23",
-      "value": 166985
+      "value": 167118
     },
     {
       "branch": "channel",
-      "display": "424",
+      "display": "426",
       "freshness": "daily",
       "freshness_label": "Updated daily",
       "href": "https://www.youtube.com/channel/UC1ryMv3ldYCOgshChVrqZNQ",
@@ -86,7 +86,7 @@
       "label": "YouTube videos",
       "source_label": "TruVINE channel · YouTube",
       "updated_at": "2026-12-23",
-      "value": 424
+      "value": 426
     },
     {
       "branch": "app",
@@ -194,7 +194,7 @@
       "label": "Latest code push",
       "source_label": "GitHub · @jnutt367",
       "updated_at": "2026-12-23",
-      "value": "2026-12-22"
+      "value": "2026-12-23"
     },
     {
       "branch": "films",
