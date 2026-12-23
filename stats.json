@@ -54,7 +54,7 @@
   "data": [
     {
       "branch": "channel",
-      "display": "962",
+      "display": "963",
       "freshness": "daily",
       "freshness_label": "Updated daily",
       "href": "https://www.youtube.com/channel/UC1ryMv3ldYCOgshChVrqZNQ",
@@ -62,7 +62,7 @@
       "label": "YouTube subscribers",
       "source_label": "TruVINE channel · YouTube",
       "updated_at": "2026-12-23",
-      "value": 962
+      "value": 963
     },
     {
       "branch": "channel",
@@ -258,7 +258,7 @@
     },
     {
       "branch": "code",
-      "display": "Dec 22, 2026",
+      "display": "Dec 23, 2026",
       "freshness": "hourly",
       "freshness_label": "Updated daily",
       "href": "https://github.com/jnutt367/jasonnutt2027softwaredeveloper",
