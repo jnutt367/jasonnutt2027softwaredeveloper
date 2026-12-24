@@ -66,7 +66,7 @@
     },
     {
       "branch": "channel",
-      "display": "167,428",
+      "display": "167,492",
       "freshness": "daily",
       "freshness_label": "Updated daily",
       "href": "https://www.youtube.com/channel/UC1ryMv3ldYCOgshChVrqZNQ",
@@ -74,7 +74,7 @@
       "label": "YouTube total views",
       "source_label": "TruVINE channel · YouTube",
       "updated_at": "2026-12-24",
-      "value": 167428
+      "value": 167492
     },
     {
       "branch": "channel",
