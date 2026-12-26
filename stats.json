@@ -54,7 +54,7 @@
   "data": [
     {
       "branch": "channel",
-      "display": "967",
+      "display": "968",
       "freshness": "daily",
       "freshness_label": "Updated daily",
       "href": "https://www.youtube.com/channel/UC1ryMv3ldYCOgshChVrqZNQ",
@@ -62,11 +62,11 @@
       "label": "YouTube subscribers",
       "source_label": "TruVINE channel · YouTube",
       "updated_at": "2026-12-26",
-      "value": 967
+      "value": 968
     },
     {
       "branch": "channel",
-      "display": "167,679",
+      "display": "167,859",
       "freshness": "daily",
       "freshness_label": "Updated daily",
       "href": "https://www.youtube.com/channel/UC1ryMv3ldYCOgshChVrqZNQ",
@@ -74,11 +74,11 @@
       "label": "YouTube total views",
       "source_label": "TruVINE channel · YouTube",
       "updated_at": "2026-12-26",
-      "value": 167679
+      "value": 167859
     },
     {
       "branch": "channel",
-      "display": "435",
+      "display": "437",
       "freshness": "daily",
       "freshness_label": "Updated daily",
       "href": "https://www.youtube.com/channel/UC1ryMv3ldYCOgshChVrqZNQ",
@@ -86,7 +86,7 @@
       "label": "YouTube videos",
       "source_label": "TruVINE channel · YouTube",
       "updated_at": "2026-12-26",
-      "value": 435
+      "value": 437
     },
     {
       "branch": "app",
