@@ -54,7 +54,7 @@
   "data": [
     {
       "branch": "channel",
-      "display": "969",
+      "display": "972",
       "freshness": "daily",
       "freshness_label": "Updated daily",
       "href": "https://www.youtube.com/channel/UC1ryMv3ldYCOgshChVrqZNQ",
@@ -62,11 +62,11 @@
       "label": "YouTube subscribers",
       "source_label": "TruVINE channel · YouTube",
       "updated_at": "2026-12-27",
-      "value": 969
+      "value": 972
     },
     {
       "branch": "channel",
-      "display": "168,177",
+      "display": "168,297",
       "freshness": "daily",
       "freshness_label": "Updated daily",
       "href": "https://www.youtube.com/channel/UC1ryMv3ldYCOgshChVrqZNQ",
@@ -74,7 +74,7 @@
       "label": "YouTube total views",
       "source_label": "TruVINE channel · YouTube",
       "updated_at": "2026-12-27",
-      "value": 168177
+      "value": 168297
     },
     {
       "branch": "channel",
@@ -186,7 +186,7 @@
     },
     {
       "branch": "code",
-      "display": "Dec 25, 2026",
+      "display": "Dec 26, 2026",
       "freshness": "hourly",
       "freshness_label": "Updated daily",
       "href": "https://github.com/jnutt367",
@@ -194,7 +194,7 @@
       "label": "Latest code push",
       "source_label": "GitHub · @jnutt367",
       "updated_at": "2026-12-27",
-      "value": "2026-12-25"
+      "value": "2026-12-26"
     },
     {
       "branch": "films",
