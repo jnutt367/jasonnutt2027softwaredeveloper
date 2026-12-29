@@ -169,7 +169,7 @@
       "id": "gh_repos",
       "label": "Public repositories",
       "source_label": "GitHub · @jnutt367, building since 2020",
-      "updated_at": "2026-12-28",
+      "updated_at": "2026-12-29",
       "value": 278
     },
     {
@@ -181,7 +181,7 @@
       "id": "gh_followers",
       "label": "GitHub followers",
       "source_label": "GitHub · @jnutt367",
-      "updated_at": "2026-12-28",
+      "updated_at": "2026-12-29",
       "value": 22
     },
     {
@@ -193,7 +193,7 @@
       "id": "gh_activity",
       "label": "Latest code push",
       "source_label": "GitHub · @jnutt367",
-      "updated_at": "2026-12-28",
+      "updated_at": "2026-12-29",
       "value": "2026-12-28"
     },
     {
@@ -258,15 +258,15 @@
     },
     {
       "branch": "code",
-      "display": "Dec 28, 2026",
+      "display": "Dec 29, 2026",
       "freshness": "hourly",
       "freshness_label": "Updated daily",
       "href": "https://github.com/jnutt367/jasonnutt2027softwaredeveloper",
       "id": "portfolio_deploy",
       "label": "This portfolio last deployed",
       "source_label": "GitHub · this site's repo",
-      "updated_at": "2026-12-28",
-      "value": "2026-12-28"
+      "updated_at": "2026-12-29",
+      "value": "2026-12-29"
     },
     {
       "branch": "code",
