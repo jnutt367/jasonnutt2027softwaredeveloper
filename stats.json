@@ -78,7 +78,7 @@
     },
     {
       "branch": "channel",
-      "display": "447",
+      "display": "456",
       "freshness": "daily",
       "freshness_label": "Updated daily",
       "href": "https://www.youtube.com/channel/UC1ryMv3ldYCOgshChVrqZNQ",
@@ -86,7 +86,7 @@
       "label": "YouTube videos",
       "source_label": "TruVINE channel · YouTube",
       "updated_at": "2026-12-30",
-      "value": 447
+      "value": 456
     },
     {
       "branch": "app",
@@ -186,7 +186,7 @@
     },
     {
       "branch": "code",
-      "display": "Dec 28, 2026",
+      "display": "Dec 29, 2026",
       "freshness": "hourly",
       "freshness_label": "Updated daily",
       "href": "https://github.com/jnutt367",
@@ -194,7 +194,7 @@
       "label": "Latest code push",
       "source_label": "GitHub · @jnutt367",
       "updated_at": "2026-12-30",
-      "value": "2026-12-28"
+      "value": "2026-12-29"
     },
     {
       "branch": "films",
